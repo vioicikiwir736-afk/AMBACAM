@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="432" height="432">
+<title>AMBACAM — darkroom camera mark</title>
+<defs><radialGradient id="bg" cx="54" cy="54" r="76" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2A1E16"/><stop offset="1" stop-color="#0A0806"/></radialGradient></defs>
+<rect width="108" height="108" fill="url(#bg)"/>
+<path fill="#E6CFA3" d="M32,39H76A7,7 0 0,1 83,46V66A7,7 0 0,1 76,73H32A7,7 0 0,1 25,66V46A7,7 0 0,1 32,39Z"/>
+<path fill="#E6CFA3" d="M41,39L45,32.5H63L67,39Z"/>
+<path fill="#8A5A3A" d="M25,44.2H83V45.6H25Z"/>
+<path fill="#0A0806" d="M30,42.6H37A1,1 0 0,1 38,43.6V46A1,1 0 0,1 37,47H30A1,1 0 0,1 29,46V43.6A1,1 0 0,1 30,42.6Z"/>
+<path fill="#B07A4F" d="M68,32.2H76A1,1 0 0,1 77,33.2V37.5H67V33.2A1,1 0 0,1 68,32.2Z"/>
+<path fill="#3A2B20" d="M41.5,57A12.5,12.5 0 1,0 66.5,57A12.5,12.5 0 1,0 41.5,57Z"/>
+<path fill="none" stroke="#B07A4F" stroke-width="1.2" d="M43.8,57A10.2,10.2 0 1,0 64.2,57A10.2,10.2 0 1,0 43.8,57Z"/>
+<path fill="#0A0806" d="M46.8,57A7.2,7.2 0 1,0 61.2,57A7.2,7.2 0 1,0 46.8,57Z"/>
+<path fill="#B07A4F" d="M49.2,54.2A2.2,2.2 0 1,0 53.6,54.2A2.2,2.2 0 1,0 49.2,54.2Z"/>
+</svg>

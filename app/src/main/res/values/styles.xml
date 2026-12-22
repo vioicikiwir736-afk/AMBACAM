@@ -1,0 +1,21 @@
+<resources>
+    <style name="FilmTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">@color/ambacam_cream_warm</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:statusBarColor">@color/ambacam_black</item>
+        <item name="android:navigationBarColor">@color/ambacam_black</item>
+        <item name="android:windowBackground">@color/ambacam_black</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="CameraTheme.Base" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:statusBarColor">@color/ambacam_black</item>
+        <item name="android:navigationBarColor">@color/ambacam_black</item>
+        <item name="android:windowBackground">@drawable/splash_screen</item>
+    </style>
+    <style name="CameraTheme" parent="CameraTheme.Base"/>
+</resources>

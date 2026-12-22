@@ -1,0 +1,7 @@
+<resources>
+    <!-- Android 12+ system splash: black darkroom background with the AMBACAM mark. -->
+    <style name="CameraTheme" parent="CameraTheme.Base">
+        <item name="android:windowSplashScreenBackground">@color/ambacam_black</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_ambacam_splash</item>
+    </style>
+</resources>
